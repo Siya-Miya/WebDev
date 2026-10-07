@@ -647,6 +647,46 @@ section {
 
 
 /* =========================
+   MAKEUP PROJECT
+========================= */
+
+.makeup-project {
+    background:
+        radial-gradient(
+            circle at 70% 25%,
+            #d69a9f,
+            transparent 25%
+        ),
+        linear-gradient(
+            135deg,
+            #3a2028,
+            #12090d
+        );
+}
+
+
+/* =========================
+   EMBER PROJECT
+========================= */
+
+.project-dark {
+    background:
+        radial-gradient(
+            circle at 35% 25%,
+            #8a4f2f,
+            transparent 25%
+        ),
+        linear-gradient(
+            135deg,
+            #241a15,
+            #090707
+        );
+}
+
+
+
+
+/* =========================
    LORI PROJECT
 ========================= */
 
